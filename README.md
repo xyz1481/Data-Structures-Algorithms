@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0881-loud-and-rich](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0881-loud-and-rich) |
 | [0943-sum-of-subarray-minimums](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0943-sum-of-subarray-minimums) |
 | [0971-shortest-bridge](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0971-shortest-bridge) |
+| [0983-minimum-cost-for-tickets](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0983-minimum-cost-for-tickets) |
 | [1048-longest-string-chain](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1048-longest-string-chain) |
 | [1383-maximum-performance-of-a-team](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1383-maximum-performance-of-a-team) |
 | [1539-kth-missing-positive-number](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1539-kth-missing-positive-number) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0879-profitable-schemes](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0879-profitable-schemes) |
 | [0943-sum-of-subarray-minimums](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0943-sum-of-subarray-minimums) |
+| [0983-minimum-cost-for-tickets](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0983-minimum-cost-for-tickets) |
 | [1048-longest-string-chain](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1048-longest-string-chain) |
 | [1250-longest-common-subsequence](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1250-longest-common-subsequence) |
 | [1437-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1437-minimum-insertion-steps-to-make-a-string-palindrome) |
