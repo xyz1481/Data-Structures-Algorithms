@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0971-shortest-bridge](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0971-shortest-bridge) |
 | [0983-minimum-cost-for-tickets](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0983-minimum-cost-for-tickets) |
 | [1048-longest-string-chain](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1048-longest-string-chain) |
+| [1049-last-stone-weight-ii](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1049-last-stone-weight-ii) |
 | [1383-maximum-performance-of-a-team](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1383-maximum-performance-of-a-team) |
 | [1539-kth-missing-positive-number](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1539-kth-missing-positive-number) |
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1669-minimum-cost-to-cut-a-stick) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0943-sum-of-subarray-minimums](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0943-sum-of-subarray-minimums) |
 | [0983-minimum-cost-for-tickets](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0983-minimum-cost-for-tickets) |
 | [1048-longest-string-chain](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1048-longest-string-chain) |
+| [1049-last-stone-weight-ii](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1049-last-stone-weight-ii) |
 | [1250-longest-common-subsequence](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1250-longest-common-subsequence) |
 | [1437-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1437-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1669-minimum-cost-to-cut-a-stick) |
@@ -286,4 +288,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/0229-majority-element-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1049-last-stone-weight-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/xyz1481/Data-Structures-Algorithms/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
